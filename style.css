@@ -1,0 +1,180 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #816300, #aec515);
+  color: #222;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px;
+}
+
+.wrapper {
+  max-width: 800px;
+  width: 100%;
+  background: #c6df06dd;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.15);
+  backdrop-filter: blur(6px);
+}
+
+
+header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+header h1 {
+  font-size: 1.8rem;
+  color: #333;
+}
+
+.subtitle {
+  font-size: 0.95rem;
+  color: #666;
+}
+
+
+.panel {
+  background: #fdfdfd;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 20px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.08);
+}
+
+.panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.panel-header h2 {
+  font-size: 1.3rem;
+  color: #444;
+}
+
+.panel-controls button,
+.panel-header button {
+  background: #5563DE;
+  border: none;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background 0.2s ease;
+}
+
+.panel-controls button:hover,
+.panel-header button:hover {
+  background: #3741a5;
+}
+
+.badge {
+  display: inline-block;
+  padding: 4px 8px;
+  font-size: 0.8rem;
+  border-radius: 4px;
+  margin-left: 8px;
+}
+
+.badge-ok {
+  background: #27ae60;
+  color: white;
+}
+
+.badge-stale {
+  background: #e67e22;
+  color: white;
+}
+
+.muted {
+  color: #777;
+}
+
+
+.currency-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 10px;
+}
+
+.form-field label {
+  font-weight: 500;
+  margin-bottom: 4px;
+  display: block;
+}
+
+input[type="number"],
+select {
+  width: 100%;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+input[type="number"]:focus,
+select:focus {
+  border-color: #5563DE;
+}
+
+.form-actions {
+  text-align: center;
+  margin-top: 12px;
+}
+
+#convert {
+  background: #27ae60;
+  border: none;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+#convert:hover {
+  background: #1f8c4d;
+}
+
+
+.conversion-result {
+  margin-top: 12px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  text-align: center;
+}
+
+
+footer {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 0.85rem;
+  color: #555;
+}
+
+
+@media (max-width: 500px) {
+  header h1 {
+    font-size: 1.4rem;
+  }
+}
